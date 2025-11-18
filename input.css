@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* @import "tailwindcss"; */
+/* npx @tailwindcss/cli -i ./input.css -o ./output.css --watch */
